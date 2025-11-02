@@ -1,0 +1,39 @@
+:root{
+  --bg:#061524;
+  --card:#0c1b26;
+  --accent:#b8860b;
+  --accent-2:#0b63a6;
+  --muted:#9fb0c6;
+  --text:#e8f1f8;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#041022);color:var(--text);-webkit-font-smoothing:antialiased}
+.wrap{width:92%;max-width:1100px;margin:0 auto}
+.site-header{padding:28px 0;border-bottom:1px solid rgba(255,255,255,0.03)}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:16px;align-items:center}
+.avatar img{width:86px;height:86px;border-radius:12px;object-fit:cover;border:2px solid rgba(184,134,11,0.6);box-shadow:0 8px 30px rgba(11,99,166,0.2)}
+.title-block h1{margin:0;font-size:22px}
+.role{color:var(--muted);margin-top:6px}
+.top-actions{display:flex;gap:12px;align-items:center}
+.btn{padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}
+.btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#041022;box-shadow:0 8px 24px rgba(184,134,11,0.08)}
+.btn-outline{border:1px solid rgba(255,255,255,0.06);color:var(--text);background:transparent}
+.main-grid{display:grid;grid-template-columns:2fr 360px;gap:22px;padding:28px 0}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 8px 24px rgba(2,6,23,0.6)}
+.about p{color:var(--muted);line-height:1.6}
+.key-metrics{display:flex;gap:12px;margin-top:14px}
+.metric{background:rgba(184,134,11,0.06);padding:12px;border-radius:8px;min-width:92px;text-align:center}
+.metric strong{display:block;color:var(--accent);font-size:18px}
+.sidebar h3{margin-top:0}
+.contact-line{color:var(--muted);margin:8px 0}
+.social{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.social-btn{display:inline-block;padding:8px 10px;border-radius:8px;background:rgba(255,255,255,0.02);color:var(--text);text-decoration:none;border:1px solid rgba(255,255,255,0.03)}
+.skills{list-style:none;padding:0;margin:10px 0 0 0;color:var(--muted)}
+.skills li{padding:6px 0;border-bottom:1px dashed rgba(255,255,255,0.03)}
+.work-card .job{margin-bottom:12px}
+.work-card h4{margin:0;color:var(--accent-2)}
+.muted{color:var(--muted);font-weight:600;font-size:13px;margin-left:8px}
+.achievements ul{color:var(--muted)}
+.site-footer{border-top:1px solid rgba(255,255,255,0.02);padding:18px 0;margin-top:24px;text-align:center;color:var(--muted);font-size:14px}
+@media (max-width:900px){.main-grid{grid-template-columns:1fr;padding:18px 0}.top-actions{display:none}.avatar img{width:72px;height:72px}}
